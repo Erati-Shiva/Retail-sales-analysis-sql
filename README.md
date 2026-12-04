@@ -143,7 +143,7 @@ It provides practical experience in data cleaning, querying, aggregation, and bu
 ## 👨‍💻 Author
 
  **ERATI SHIVA**
-GitHub: (https://github.com/users/Erati-Shiva/)
+GitHub: (https://github.com/Erati-Shiva/)
 
 LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/erati-shiva-9a5611236/)
 
